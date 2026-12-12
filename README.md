@@ -38,3 +38,7 @@ modules=input,radial
 ```
 
 The sync records the full commit and checksum, replaces the embedding script and refreshes only the selected production sources. Treat the snapshot as generated. To add a module, register it in `settings.gradle` and keep its production classes under `net.j40climb.toolkit.<module>`.
+
+## Engineering context
+
+[Architecture](ARCHITECTURE.md) · [Integrations](INTEGRATIONS.md) · [Testing](docs/testing.md) · [Ecosystem](https://github.com/jeremyepling/minecraft-workspace/blob/main/workspace/ARCHITECTURE.md)
