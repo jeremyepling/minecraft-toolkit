@@ -1,0 +1,1 @@
+Follow the parent Minecraft workspace instructions. Keep modules dependency-free and compatible with Java 21 and 25. Use the workspace check launcher. Keep mod-specific gameplay and loader APIs in consumers. Verify each affected consumer and update its toolkit pin before publishing changes across mods.
