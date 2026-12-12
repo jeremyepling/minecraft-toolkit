@@ -1,0 +1,16 @@
+subprojects {
+    apply plugin: 'java-library'
+    repositories { mavenCentral() }
+
+    // Compile against the oldest supported API, even on a newer JDK.
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 21
+        options.encoding = 'UTF-8'
+    }
+
+    dependencies {
+        testImplementation 'org.junit.jupiter:junit-jupiter:6.1.3'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+    tasks.named('test') { useJUnitPlatform() }
+}

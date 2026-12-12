@@ -1,0 +1,3 @@
+rootProject.name = 'minecraft-toolkit'
+include 'input', 'radial', 'inventory'
+rootProject.children.each { it.projectDir = file("modules/${it.name}") }
