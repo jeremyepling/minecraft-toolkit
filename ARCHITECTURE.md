@@ -1,6 +1,6 @@
 # Minecraft Toolkit architecture
 
-Production modules are separate Java 21 libraries. The input module interprets timing, radial computes layout and selection, and inventory operates on slot allocation and accepted counts. Keep them independent of Minecraft, the loaders and one another. A game adapter supplies stack identity, item mutations, key events, rendering and persistence.
+Production modules are separate Java 21 libraries. The input module interprets timing, radial computes layout, selection and sector vertices, and inventory operates on slot allocation and accepted counts. Keep them independent of Minecraft, the loaders and one another. A game adapter supplies stack identity, item mutations, key events, rendering and persistence.
 
 ## Distribution
 

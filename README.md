@@ -5,7 +5,7 @@ Small Java libraries maintained here and compiled into each mod that uses them. 
 | Module | Owns | Consumers |
 | --- | --- | --- |
 | `input` | Tap, double-tap and hold recognition | Hammer, Builder’s Workshop |
-| `radial` | Wheel geometry and wedge selection | Hammer, Builder’s Workshop |
+| `radial` | Wheel layout, hit testing and solid or feathered sector vertices | Hammer, Builder’s Workshop |
 | `inventory` | Slot allocation and accepted-count transfers | Builder’s Workshop, FloraFauna, Frenchies |
 
 Keep modules independent of each other and the game. The mod supplies key events, drawing, gameplay rules, stack comparisons and changes to live inventories. Never expose toolkit classes across mod boundaries.
