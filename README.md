@@ -4,9 +4,11 @@ Small Java libraries maintained here and compiled into each mod that uses them. 
 
 | Module | Owns | Consumers |
 | --- | --- | --- |
-| `input` | Tap, double-tap and hold recognition | Hammer, Builder’s Workshop |
-| `radial` | Wheel layout, hit testing and solid or feathered sector vertices | Hammer, Builder’s Workshop |
+| `input` | Tap, double-tap and hold recognition | Hammer, Block & Brush |
+| `radial` | Wheel layout, hit testing, release selection and sector vertices | Hammer, Block & Brush |
 | `inventory` | Slot allocation and accepted-count transfers | Builder’s Workshop, FloraFauna, Frenchies |
+
+Use one RadialSelection per hold across all rings and pages. Mark explicit choices, including alternate actions, with choseExplicitly(). On release of the opening binding, pass the current controls and GUI pointer position to release(). Only enabled targets under the pointer select. Cancel interrupted holds without calling release().
 
 Keep modules independent of each other and the game. The mod supplies key events, drawing, gameplay rules, stack comparisons and changes to live inventories. Never expose toolkit classes across mod boundaries.
 
