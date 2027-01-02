@@ -3,7 +3,12 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
+  scope:
+    uses: jeremyepling/minecraft-workspace/.github/workflows/prose.yml@fb770a242aaffcde12a6f82139f51d0ca472aa3f
+
   test:
+    needs: scope
+    if: ${{ !cancelled() && needs.scope.outputs.prose != 'true' }}
     runs-on: ubuntu-latest
     strategy:
       matrix:
