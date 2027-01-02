@@ -6,7 +6,7 @@ Small Java libraries maintained here and compiled into each mod that uses them. 
 | --- | --- | --- |
 | `input` | Tap, double-tap and hold recognition | Hammer, Block & Brush |
 | `radial` | Wheel layout, hit testing, release selection and sector vertices | Hammer, Block & Brush |
-| `inventory` | Slot allocation and accepted-count transfers | Builder’s Workshop, FloraFauna, Frenchies |
+| `inventory` | Slot allocation and accepted-count transfers | Block & Brush, FloraFauna, Frenchies |
 
 Use one RadialSelection per hold across all rings and pages. Mark explicit choices, including alternate actions, with choseExplicitly(). On release of the opening binding, pass the current controls and GUI pointer position to release(). Only enabled targets under the pointer select. Cancel interrupted holds without calling release().
 
